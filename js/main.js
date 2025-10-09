@@ -6,3 +6,28 @@ document.addEventListener('DOMContentLoaded', function() {
     nav.classList.toggle('active');
   });
 });
+const items = document.querySelectorAll('.accordion-header');
+items.forEach(item => {
+  item.addEventListener('click', () => {
+    const content = item.nextElementSibling;
+    content.style.display = content.style.display === 'block' ? 'none' : 'block';
+  });
+});
+</script>
+
+</body>
+</html>
+
+item.addEventListener('click', () => {
+  item.classList.toggle('active');
+  const content = item.nextElementSibling;
+  content.style.display = content.style.display === 'block' ? 'none' : 'block';
+});
+const headers = document.querySelectorAll('.accordion-header');
+
+headers.forEach(header => {
+  header.addEventListener('click', () => {
+    const content = header.nextElementSibling;
+    content.style.display = content.style.display === 'block' ? 'none' : 'block';
+  });
+});

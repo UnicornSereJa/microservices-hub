@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microservices Hub — О микросервисах</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/getbase/base/css/base.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container flex items-center justify-between">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Microservices Hub" width="48" height="48">
+        <span>Microservices Hub</span>
+      </a>
+      <nav class="nav">
+        <ul class="menu flex gap-2">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html" class="active">О микросервисах</a></li>
+          <li><a href="architecture.html">Архитектура</a></li>
+          <li><a href="tools.html">Инструменты</a></li>
+          <li><a href="blog.html">Блог</a></li>
+          <li><a href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Меню">&#9776;</button>
+    </div>
+  </header>
+
+  <main class="container flex flex-wrap">
+    <section class="content col col-8">
+      <h1>Что такое микросервисы?</h1>
+      <p>Микросервисы — это архитектурный стиль, при котором приложение строится как набор независимых сервисов. Каждый сервис отвечает за определённую бизнес-логику и может развёртываться и масштабироваться отдельно.</p>
+
+      <h2>Основные принципы</h2>
+      <ol>
+        <li>Декомпозиция по бизнес-функциям</li>
+        <li>Независимое развёртывание</li>
+        <li>Чёткие интерфейсы (обычно REST API)</li>
+        <li>Автономность команд</li>
+      </ol>
+
+      <h2>Преимущества</h2>
+      <ul>
+        <li>Гибкость разработки</li>
+        <li>Лучшая масштабируемость</li>
+        <li>Упрощённое обновление</li>
+        <li>Устойчивость к сбоям</li>
+      </ul>
+
+      <h2>Недостатки</h2>
+      <ul>
+        <li>Сложность в настройке инфраструктуры</li>
+        <li>Необходимость DevOps-инструментов</li>
+        <li>Рост числа взаимодействий между сервисами</li>
+      </ul>
+    </section>
+
+    <aside class="sidebar col col-4">
+      <h3>Навигация</h3>
+      <ul>
+        <li><a href="architecture.html">Архитектура</a></li>
+        <li><a href="tools.html">Инструменты</a></li>
+        <li><a href="patterns.html">Паттерны</a></li>
+        <li><a href="cases.html">Примеры компаний</a></li>
+      </ul>
+
+      <h3>Факт дня</h3>
+      <p>Netflix перешёл на микросервисы в 2010 году для повышения стабильности своей платформы.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container flex justify-between flex-wrap">
+      <p>© 2025 Microservices Hub</p>
+      <a href="project.html">О проекте</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microservices Hub — Инструменты</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/getbase/base/css/base.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container flex items-center justify-between">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Microservices Hub" width="48" height="48">
+        <span>Microservices Hub</span>
+      </a>
+      <nav class="nav">
+        <ul class="menu flex gap-2">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О микросервисах</a></li>
+          <li><a href="architecture.html">Архитектура</a></li>
+          <li><a href="tools.html" class="active">Инструменты</a></li>
+          <li><a href="blog.html">Блог</a></li>
+          <li><a href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Меню">&#9776;</button>
+    </div>
+  </header>
+
+  <main class="container flex flex-wrap">
+    <section class="content col col-8">
+      <h1>Инструменты для микросервисов</h1>
+      <p>Для разработки и поддержки микросервисов используют разнообразные технологии и платформы. Ниже приведены ключевые инструменты.</p>
+
+      <div class="tool-cards flex flex-wrap gap-2">
+        <div class="card col col-6">
+          <a href="https://www.docker.com/" target="_blank" class="tool-link">
+            <img src="img/tools/docker.png" alt="Docker" title="Docker — контейнеризация микросервисов">
+          </a>
+          <h3>Docker</h3>
+          <p>Контейнеризация сервисов для независимого развёртывания и масштабирования.</p>
+        </div>
+
+        <div class="card col col-6">
+          <a href="https://kubernetes.io/" target="_blank" class="tool-link">
+            <img src="img/tools/kubernetes.png" alt="Kubernetes" title="Kubernetes — оркестрация контейнеров">
+          </a>
+          <h3>Kubernetes</h3>
+          <p>Оркестрация контейнеров и управление масштабированием микросервисов.</p>
+        </div>
+
+        <div class="card col col-6">
+          <a href="https://www.nginx.com/products/nginx/" target="_blank" class="tool-link">
+            <img src="img/tools/api-gateway.png" alt="API Gateway" title="API Gateway — управление маршрутизацией запросов">
+          </a>
+          <h3>API Gateway</h3>
+          <p>Управление маршрутизацией запросов между клиентами и сервисами.</p>
+        </div>
+
+        <div class="card col col-6">
+          <a href="https://prometheus.io/" target="_blank" class="tool-link">
+            <img src="img/tools/prometheus.png" alt="Prometheus" title="Prometheus — мониторинг сервисов">
+          </a>
+          <h3>Prometheus</h3>
+          <p>Сбор метрик и мониторинг состояния сервисов.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <aside class="sidebar col col-4">
+      <h3>Навигация</h3>
+      <ul>
+        <li><a href="architecture.html">Архитектура</a></li>
+        <li><a href="patterns.html">Паттерны</a></li>
+        <li><a href="cases.html">Примеры компаний</a></li>
+        <li><a href="blog.html">Блог</a></li>
+      </ul>
+
+      <h3>Совет</h3>
+      <p>Выбирайте инструменты, подходящие конкретно для вашей команды и инфраструктуры.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container flex justify-between flex-wrap">
+      <p>© 2025 Microservices Hub</p>
+      <a href="project.html">О проекте</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

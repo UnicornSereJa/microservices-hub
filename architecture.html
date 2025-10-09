@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microservices Hub — Архитектура</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/getbase/base/css/base.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container flex items-center justify-between">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Microservices Hub" width="48" height="48">
+        <span>Microservices Hub</span>
+      </a>
+      <nav class="nav">
+        <ul class="menu flex gap-2">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="about.html">О микросервисах</a></li>
+          <li><a href="architecture.html" class="active">Архитектура</a></li>
+          <li><a href="tools.html">Инструменты</a></li>
+          <li><a href="blog.html">Блог</a></li>
+          <li><a href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <button class="burger" aria-label="Меню">&#9776;</button>
+    </div>
+  </header>
+
+  <main class="container flex flex-wrap">
+    <section class="content col col-8">
+      <h1>Архитектура микросервисов</h1>
+      <p>Микросервисная архитектура строится из множества независимых сервисов, которые общаются друг с другом через API. Ниже приведена сравнительная таблица монолитной и микросервисной архитектуры.</p>
+
+      <h2>Сравнение архитектур</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Критерий</th>
+            <th>Монолит</th>
+            <th>Микросервисы</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Разработка</td>
+            <td>Единая команда</td>
+            <td>Несколько независимых команд</td>
+          </tr>
+          <tr>
+            <td>Развёртывание</td>
+            <td>Полностью целиком</td>
+            <td>Каждый сервис отдельно</td>
+          </tr>
+          <tr>
+            <td>Масштабируемость</td>
+            <td>Горизонтально сложно</td>
+            <td>Легко масштабируются отдельные сервисы</td>
+          </tr>
+          <tr>
+            <td>Сбой</td>
+            <td>Может остановить всё приложение</td>
+            <td>Локальный сбой сервиса, остальное работает</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Пример диаграммы</h2>
+      <img src="img/microservices-architecture.png" alt="Диаграмма микросервисной архитектуры" style="width:100%; max-width:600px;">
+
+      <h2>Видео-обзор</h2>
+      <p>Краткая лекция о микросервисах:</p>
+      <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;">
+        <iframe src="https://youtu.be/rCbdQc42eCw?si=A0woaIcJC2S-p7i7" title="Видео о микросервисах" style="position:absolute;top:0;left:0;width:100%;height:100%;" frameborder="0" allowfullscreen></iframe>
+      </div>
+
+    </section>
+
+    <aside class="sidebar col col-4">
+      <h3>Навигация</h3>
+      <ul>
+        <li><a href="about.html">О микросервисах</a></li>
+        <li><a href="tools.html">Инструменты</a></li>
+        <li><a href="patterns.html">Паттерны</a></li>
+        <li><a href="cases.html">Примеры компаний</a></li>
+      </ul>
+
+      <h3>Совет эксперта</h3>
+      <p>Используйте отдельные сервисы для независимого масштабирования и обновлений, чтобы минимизировать простой системы.</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container flex justify-between flex-wrap">
+      <p>© 2025 Microservices Hub</p>
+      <a href="project.html">О проекте</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

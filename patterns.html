@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Microservices Hub — Паттерны</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/getbase/base/css/base.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container flex items-center justify-between">
+    <a href="index.html" class="logo">
+      <img src="img/logo.png" alt="Microservices Hub" width="48" height="48">
+      <span>Microservices Hub</span>
+    </a>
+    <nav class="nav">
+      <ul class="menu flex gap-2">
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="about.html">О микросервисах</a></li>
+        <li><a href="architecture.html">Архитектура</a></li>
+        <li><a href="tools.html">Инструменты</a></li>
+        <li><a href="patterns.html" class="active">Паттерны</a></li>
+        <li><a href="contact.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <button class="burger" aria-label="Меню">&#9776;</button>
+  </div>
+</header>
+
+<main class="container flex flex-wrap">
+  <section class="content col col-8">
+    <h1>Популярные паттерны микросервисов</h1>
+    <p>Ниже представлены основные архитектурные паттерны, которые помогают строить надёжные и масштабируемые микросервисы.</p>
+
+    <div class="accordion">
+      <article class="accordion-item">
+        <header class="accordion-header">API Gateway</header>
+        <div class="accordion-content">
+          <p>Паттерн, при котором все внешние запросы проходят через один сервис-шлюз, который маршрутизирует их к нужным микросервисам.</p>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <header class="accordion-header">Database per Service</header>
+        <div class="accordion-content">
+          <p>Каждый сервис имеет свою отдельную базу данных, что повышает независимость и снижает связность между сервисами.</p>
+        </div>
+      </article>
+
+      <article class="accordion-item">
+        <header class="accordion-header">Event-Driven</header>
+        <div class="accordion-content">
+          <p>Сервисы обмениваются событиями через брокер сообщений (Kafka, RabbitMQ), что позволяет уменьшить прямые зависимости.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <aside class="sidebar col col-4">
+    <h3>Навигация</h3>
+    <ul>
+      <li><a href="tools.html">Инструменты</a></li>
+      <li><a href="cases.html">Примеры компаний</a></li>
+      <li><a href="blog.html">Блог</a></li>
+    </ul>
+
+    <h3>Совет</h3>
+    <p>Используйте паттерны комбинированно, чтобы каждый сервис был независимым, масштабируемым и отказоустойчивым.</p>
+  </aside>
+</main>
+
+<footer class="site-footer">
+  <div class="container flex justify-between flex-wrap">
+    <p>© 2025 Microservices Hub</p>
+    <a href="project.html">О проекте</a>
+  </div>
+</footer>
+
+<script>
+const items = document.querySelectorAll('.accordion-header');
+items.forEach(item => {
+  item.addEventListener('click', () => {
+    const content = item.nextElementSibling;
+    content.style.display = content.style.display === 'block' ? 'none' : 'block';
+  });
+});
+</script>
+
+</body>
+</html>
