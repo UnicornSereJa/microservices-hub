@@ -10,24 +10,27 @@
 <body>
 
 <header class="site-header">
-  <div class="container flex items-center justify-between">
+  <div class="container flex justify-between align-center">
     <a href="index.html" class="logo">
-      <img src="img/logo.png" alt="Microservices Hub" width="48" height="48">
-      <span>Microservices Hub</span>
+      <img src="img/logo.png" alt="Логотип Microservices Hub" width="50" height="50">
     </a>
-    <nav class="nav">
-      <ul class="menu flex gap-2">
+
+    <button class="burger" id="burger" aria-label="Меню">
+      ☰
+    </button>
+
+    <nav class="main-nav" id="main-nav">
+      <ul class="flex">
         <li><a href="index.html">Главная</a></li>
-        <li><a href="about.html">О микросервисах</a></li>
-        <li><a href="architecture.html">Архитектура</a></li>
         <li><a href="tools.html">Инструменты</a></li>
-        <li><a href="patterns.html" class="active">Паттерны</a></li>
-        <li><a href="contact.html">Контакты</a></li>
+        <li><a href="patterns.html">Паттерны</a></li>
+        <li><a href="articles.html">Статьи</a></li>
+        <li><a href="project.html">О проекте</a></li>
       </ul>
     </nav>
-    <button class="burger" aria-label="Меню">&#9776;</button>
   </div>
 </header>
+
 
 <main class="container flex flex-wrap">
   <section class="content col col-8">
